@@ -3,11 +3,11 @@
 
 
 
-$now = new date(date_timestamp_get('Y-m-d H:i'));
+$now = new DateTime(); //fecha y hora actual
 //hora inicial
-$dtA = new date('2013-07-12 17:02'); //inicio del evento
+$dtA = new DateTime('2013-07-12 17:02'); //inicio del evento
 //hora final
-$dtB = new date('2013-07-12 17:04'); //cierre del evento
+$dtB = new DateTime('2013-07-12 17:04'); //cierre del evento
 //hora  llegada
 //$dtC = new DateTime('08/12/2013 09:00AM');
 
